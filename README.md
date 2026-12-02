@@ -20,5 +20,3 @@
     </td>
   </tr>
 </table>
-
-${/text{/color{#b8e9f7}gwjdhfq}}$
