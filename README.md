@@ -9,7 +9,7 @@
 </table>
 
 <p align="center">
-  <img src="https://file.garden/Zr7c2z6pYQlUCIkg/20261126_201448.gif" width=270>
+  <img src="https://file.garden/Zr7c2z6pYQlUCIkg/202611261448.gif" width=270>
 </p>
 
 ⠀
