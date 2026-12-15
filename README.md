@@ -8,7 +8,7 @@
   </td>
   <td>
     <img src="https://file.garden/Zr7c2z6pYQlUCIkg/Untitled1774_20261215100647.png" width=120><br>
-    <img src="https://files.catbox.moe/u9j00q.gif">𓈒ֵ⠀⠀<b>atlas</b> <sub>or</sub> al<br>
+    <img src="https://files.catbox.moe/u9j00q.gif">𓈒ֵ⠀⠀<b>atlas</b> <sub>or</sub> al<a href="https://en.pronouns.page/@suhui">±</a><br>
     ┈ he<sup>him</sup>⠀୨୧⠀16<br>
     <a href="https://arab.org/">arab.org</a> ꜛ｡✿ᴗ ᴗ)<br> 
     <img src="https://file.garden/Zr7c2z6pYQlUCIkg/Tumblr_l_533611403801492.jpg" width=120><br>
