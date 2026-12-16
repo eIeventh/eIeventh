@@ -21,7 +21,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://file.garden/Zr7c2z6pYQlUCIkg/Tumblr_l_533071304547844.jpg" width=30>⑅𓈒⠀<a href="https://gongzi.straw.page">straw</a> ⠀(✿◡‿◡) no listo #unfinished<br>
+      <img src="https://file.garden/Zr7c2z6pYQlUCIkg/Tumblr_l_533071304547844.jpg" width=30>⑅𓈒⠀<a href="https://gongzi.straw.page">straw</a> ⠀(✿◡‿◡) ⠀⠀no listo → #unfinished<br>
       <div align="center">
       <details><summary>♥︎♥︎</summary>
         <p>
