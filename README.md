@@ -23,9 +23,9 @@
     <td>
       <img src="https://file.garden/Zr7c2z6pYQlUCIkg/Tumblr_l_533071304547844.jpg" width=30>⑅𓈒⠀<a href="https://gongzi.straw.page">straw</a> ⠀(✿◡‿◡) ⠀⠀no listo → #unfinished<br>
       <div align="center">
-      <details><summary>━━♥︎━━</summary>
+      <details><summary>━━━━━━♥︎━━━━━━</summary>
         <p>
-          <img src="https://file.garden/Zr7c2z6pYQlUCIkg/teasing-cute.gif" width=200><br>
+          <img src="https://file.garden/Zr7c2z6pYQlUCIkg/teasing-cute.gif" width=150><br>
           a person's wavering starts from the first<br>
           time their heart softens ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
         </p>
